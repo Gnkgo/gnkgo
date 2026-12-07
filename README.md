@@ -25,7 +25,7 @@ YAML                       81 hrs 55 mins        ⣷⣀⣀⣀⣀⣀⣀⣀⣀⣀�
 <!--START_SECTION:waka2-->
 
 ```scala
-From: 28 November 2026 - To: 05 December 2026
+From: 29 November 2026 - To: 06 December 2026
 
 Total Time: 6 hrs 22 mins
 
